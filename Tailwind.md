@@ -1,6 +1,5 @@
 ## extend style
 If you want to extend the style, you need to write like this.<br/>
-<br/>
 <pre>
 theme: {<br/>
     extend: {<br/>
